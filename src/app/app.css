@@ -1,0 +1,75 @@
+/* --- Contenedor Principal del Navbar --- */
+nav {
+  background-color: #0f172a; /* Azul oscuro elegante */
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+  padding: 0 30px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Distribuye el logo a la izquierda y menú a la derecha */
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* Asegura que se mantenga arriba al hacer scroll */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* --- Simulación de Marca o Logotipo --- */
+nav::before {
+  content: "🌱 AgroTecno";
+  color: #ffffff;
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.5px;
+}
+
+/* --- Contenedor Interno para los Enlaces --- */
+/* Nota: Si tus etiquetas 'a' están sueltas dentro de nav, 
+   este bloque agrupa su comportamiento visual a la derecha */
+nav {
+  gap: 20px;
+}
+
+/* --- Estilos para los Enlaces de Navegación --- */
+nav a {
+  color: #94a3b8; /* Gris azulado suave (menos pesado que el blanco puro) */
+  text-decoration: none;
+  font-family: sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 8px 16px;
+  border-radius: 8px; /* Bordes redondeados modernos */
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* --- Efecto Hover (Pasar el mouse) --- */
+nav a:hover {
+  color: #38bdf8; /* Celeste brillante */
+  background-color: rgba(56, 189, 248, 0.08); /* Fondo sutil degradado */
+}
+
+/* --- Opcional: Estilo para la Ruta Activa (Donde está el cliente) --- */
+/* Si usas routerLinkActive="active-link" en el HTML, se aplicará este estilo: */
+nav a.active-link {
+  color: #14b8a6; /* Turquesa corporativo */
+  background-color: rgba(20, 184, 166, 0.1);
+}
+
+/* --- Ajuste del área de Contenido (Debajo del Navbar) --- */
+.contenido {
+  padding: 40px 20px;
+  max-width: 1100px; /* Ampliado para lucir mejor con las grids de los carriles */
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+
+h2 {
+  color: #0f172a;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 12px;
+  margin-top: 0;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
